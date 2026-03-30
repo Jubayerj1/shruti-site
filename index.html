@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ছোটদের গল্পের পাতা</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans Bengali", "Hind Siliguri", sans-serif;
+      background: linear-gradient(180deg, #fff7e6 0%, #ffe9f3 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 900px;
+      background: #ffffffcc;
+      backdrop-filter: blur(6px);
+      border-radius: 28px;
+      padding: 32px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+      border: 2px solid #fff;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .page::before,
+    .page::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0.35;
+      z-index: 0;
+    }
+
+    .page::before {
+      width: 180px;
+      height: 180px;
+      background: #ffd6e8;
+      top: -60px;
+      right: -40px;
+    }
+
+    .page::after {
+      width: 140px;
+      height: 140px;
+      background: #ffe9a8;
+      bottom: -40px;
+      left: -30px;
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #ff7eb6;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(30px, 5vw, 52px);
+      color: #7a2e52;
+      line-height: 1.15;
+    }
+
+    .subtitle {
+      margin-top: 12px;
+      font-size: 18px;
+      color: #6c5b66;
+    }
+
+    .story-box {
+      margin-top: 28px;
+      background: #fffafc;
+      border: 2px dashed #ffb3d1;
+      border-radius: 22px;
+      padding: 24px;
+    }
+
+    .story-title {
+      margin: 0 0 14px;
+      font-size: 28px;
+      color: #d94b8a;
+    }
+
+    .story-box p {
+      margin: 0 0 14px;
+      font-size: 18px;
+      line-height: 1.85;
+      color: #3f3340;
+    }
+
+    .footer-note {
+      margin-top: 22px;
+      font-size: 15px;
+      color: #7d6b77;
+      text-align: center;
+    }
+
+    .stars {
+      display: flex;
+      gap: 10px;
+      margin-top: 18px;
+      font-size: 24px;
+    }
+
+    @media (max-width: 640px) {
+      .page { padding: 22px; }
+      .story-box p { font-size: 17px; }
+      .story-title { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <section class="page">
+    <div class="content">
+      <div class="badge">শ্রুতি শ্রুতি স্টোরি পেজ</div>
+
+      <div class="stars">
+        <span>⭐</span>
+        <span>🌈</span>
+        <span>📖</span>
+        <span>🧸</span>
+      </div>
+
+      <div class="story-box">
+        <h2 class="story-title">শ্রুতি মিষ্টি</h2>
+        <p>শ্রুতি নামে মেয়ে এক, হাসলে লাগে বেশই টেক!</p>
+        <p>চোখ দুটো তার ঝিকিমিকি, দেখলে লাগে চকোলেট-মিকি 🍫</p>
+        <p>কখনো আবার রাগ দেখায়, মিনিটেই সব ভোলাও যায়!</p>
+        <p>বললে “sorry” হাসি দেয়, মনে হয়—এই তো সে!</p>
+        <p>কথা বলে টুকটাক করে, হাসায় সবাই আশেপাশে ঘুরে,</p>
+        <p>বন্ধুদের সে রাজকুমারী, নিজের মতো আরেকটা নাই আরি!</p>
+        <p>কখনো বলে “আমি না রাগ করি!”, কিন্তু রাগটা আসে ধরি ধরি 😄</p>
+        <p>তবু শেষে মিষ্টি হেসে, সবাইকে সে কাছে টানে বেশে।</p>
+        <p>শ্রুতি তুমি দারুণ এক, তোমায় নিয়ে কবিতা লেখ!</p>
+        <p>হাসি, রাগ আর ছোট্ট খুনসুটি—সব মিলিয়ে perfect তুমি, শ্রুতি 💖</p>
+      </div>
+
+    </div>
+  </section>
+</body>
+</html>
